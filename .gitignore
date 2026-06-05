@@ -1,0 +1,30 @@
+# ============================================================
+#  JarvisOrange - file da NON condividere / committare
+# ============================================================
+
+# CHIAVI API IN CHIARO — non condividere MAI
+config/keys.json
+config/preferences.json
+
+# Vecchio sistema chiavi (se mai ricomparisse)
+config/api_keys.json
+config/api_keys.enc
+
+# Ambiente Python e cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Log e file generati a runtime
+logs/
+reminders/
+output/
+musica_temp/
+
+# Anteprime / screenshot di test
+preview.png
+
+# File temporanei
+*.tmp
+*.json.tmp

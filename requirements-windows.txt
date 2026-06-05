@@ -1,0 +1,4 @@
+comtypes
+pycaw
+win10toast
+pywinauto
