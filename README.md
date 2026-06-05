@@ -18,7 +18,8 @@ text. **It replies in whatever language you speak.**
   - **Gemini** → https://aistudio.google.com/apikey
   - **Groq** → https://console.groq.com/keys (starts with `gsk_`)
 
----
+---<img width="1919" height="984" alt="Screenshot 2026-06-05 151031" src="https://github.com/user-attachments/assets/a463a305-bb8e-443c-b3e9-23433be8b236" />
+
 
 ## ⬇️ Install (one command)
 Open **PowerShell** and paste:
